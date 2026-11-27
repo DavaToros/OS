@@ -1,4 +1,7 @@
 /linked
 /dynamic
+/main
+/parent
+/child
 /lib*.dylib
 .DS_Store
