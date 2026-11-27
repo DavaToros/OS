@@ -48,7 +48,6 @@ int main(int argc, char *argv[]) {
     long long *parallel = allocate((size_t)n * sizeof(long long));
     int threads = choose_threads(&arrays, limit);
 
-    // Прогрев памяти перед замерами.
     sum_sequential(&arrays, sequential);
     sum_sequential(&arrays, parallel);
     double start = current_time_ms();
